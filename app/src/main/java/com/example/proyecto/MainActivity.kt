@@ -12,7 +12,7 @@ import android.widget.EditText
 class MainActivity : AppCompatActivity() {
 
     companion object {
-        const val EXTRA_NOMBRE = "nombre"
+        const val EXTRA_NOMBRE = "nombres"
         const val EXTRA_APELLIDO = "apellido"
         const val EXTRA_NUMERO = "numero"
     }
